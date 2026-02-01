@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - MY.Store</title>
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+    <header class="advanced-header">
+        <div class="container header-container">
+            <h1 class="logo">MY.Store</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="./home.html">HOME</a></li>
+                    <li><a href="./shop.html">SHOP</a></li>
+                    <li><a href="./contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+            <div class="search-container">
+                <input type="text" placeholder="Search">
+                <button class="search-btn">Search</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="order-management">
+        <h2 class="section-title">Customer Support Dashboard</h2>
+        <div class="table-container">
+            <table class="custom-table">
+                <thead>
+                    <tr>
+                        <th>Order Details</th>
+                        <th>Refund & Returns</th>
+                        <th>Cancel & Complain</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="cell-content">
+                                <button class="table-btn">Track Order</button>
+                                <div class="contact-info">
+                                    <span>📞 +1 555-0101</span>
+                                    <span>📧 orders@mystore.com</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="cell-content">
+                                <button class="table-btn">Request Refund</button>
+                                <div class="contact-info">
+                                    <span>📞 +1 555-0202</span>
+                                    <span>📧 returns@mystore.com</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="cell-content">
+                                <button class="table-btn">File Complaint</button>
+                                <div class="contact-info">
+                                    <span>📞 +1 555-0303</span>
+                                    <span>📧 help@mystore.com</span>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="contact-form-section">
+        <div class="contact-form-wrapper">
+            <h2 class="section-title">Send Us a Message</h2>
+            <form class="advanced-contact-form">
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="+1 (555) 000-0000" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Subject</label>
+                    <input type="text" placeholder="What is this regarding?" required>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="6" placeholder="Type your message here..." required></textarea>
+                </div>
+                <button type="submit" class="submit-form-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="mega-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3 class="footer-logo">MY.Store</h3>
+                <p>MY.Store is a modern e-commerce platform offering high-quality products with a smooth and secure shopping experience.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Pages</h4>
+                <ul>
+                    <li><a href="./home.html">Home</a></li>
+                    <li><a href="./shop.html">Store</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Help Center</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: <span>support@myshop.com</span></p>
+                <p>Phone: <span>+1 234 567 890</span></p>
+                <p>Location: <span>Worldwide</span></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 MyShop. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+    <div class="cart-trigger" id="openCart">
+      <div class="cart-icon-bg">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      </div>
+      <span class="cart-badge">0</span>
+  </div>
+
+  <div class="cart-overlay" id="cartOverlay">
+      <div class="cart-drawer">
+          <div class="cart-header">
+              <h2 class="cart-title">BAG</h2>
+              <div class="header-actions">
+                  <button class="remove-all-btn">REMOVE</button>
+                  <button class="close-cart" id="closeCart">&times;</button>
+              </div>
+          </div>
+
+          <div class="cart-content">
+              <div class="empty-cart-msg">
+                  <p>Your bag is currently empty.</p>
+              </div>
+
+              <div class="order-note-container">
+                  <label>Add Order Note</label>
+                  <textarea placeholder="Write your instructions here..."></textarea>
+              </div>
+          </div>
+
+          <div class="cart-footer">
+              <p class="shipping-info">Shipping & taxes calculated at checkout.</p>
+              <button class="checkout-btn">
+                  <span>CHECKOUT</span>
+                  <span class="divider">•</span>
+                  <span>PKR 0.00</span>
+              </button>
+          </div>
+      </div>
+  </div>
+
+  <script src="./cart.js"></script>
+
+  <script>
+      const openBtn = document.getElementById('openCart');
+      const closeBtn = document.getElementById('closeCart');
+      const overlay = document.getElementById('cartOverlay');
+
+      openBtn.addEventListener('click', () => {
+          overlay.classList.add('active');
+          document.body.style.overflow = 'hidden'; // Stop scrolling
+      });
+
+      closeBtn.addEventListener('click', () => {
+          overlay.classList.remove('active');
+          document.body.style.overflow = 'auto';
+      });
+
+      // Close on clicking outside the drawer
+      overlay.addEventListener('click', (e) => {
+          if (e.target === overlay) {
+              overlay.classList.remove('active');
+              document.body.style.overflow = 'auto';
+          }
+      });
+      
+  </script>
+</body>
+</html>

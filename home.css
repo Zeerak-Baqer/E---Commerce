@@ -1,0 +1,678 @@
+/* Styling for the Navbar background using your forest image */
+.advanced-header {
+    background: #050801;
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                      url('614824-3840x2160-desktop-4k-belarus-wallpaper-image.jpg');
+    background-size: cover;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #050801; /* Dark theme to match the image */
+    font-family: Arial, sans-serif;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.logo {
+    color: #30a632;
+    font-size: 35px;
+    margin: 0;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 900;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #30a632;
+}
+
+.search-container {
+    display: flex;
+    border: 1px solid #30a632;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.search-container input {
+    background: transparent;
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    outline: none;
+}
+
+.search-btn {
+    background: #30a632;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+/* ====== Carousel Section ====== */
+.carousel-container {
+    width: 100%;
+    height: 60vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+.carousel-caption {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.shop-now-btn {
+    display: inline-block;
+    padding: 12px 35px;
+    background: #ffffff;
+    color: #333;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+    
+}
+
+.shop-now-btn:hover {
+    background: #30a632;
+    color: white;
+}
+
+/* ====== Advanced Glass Cards ====== */
+.product-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px); /* Frosted glass effect from ss(1).png */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    overflow: hidden;
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-10px);
+    border-color: #30a632;
+}
+
+.card-image {
+    height: 200px;
+    position: relative;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #30a632;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card-info { padding: 20px; }
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.price { font-size: 1.4rem; font-weight: bold; }
+
+.add-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background: #30a632;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* ====== Carousel Section ====== */
+.carousel-container {
+    width: 100%;
+    height: 85vh; /* Increased visibility as requested */
+    position: relative;
+    overflow: hidden;
+    background: #050801; /* Dark background to match image theme */
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(65%); /* Darkens image slightly for text contrast */
+}
+
+/* Opacity decrease at the bottom border */
+.carousel-bottom-fade {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 180px; /* Depth of the fade */
+    /* Transitions from fully transparent to the solid dark page background */
+    background: linear-gradient(to bottom, rgba(5, 8, 1, 0), rgba(5, 8, 1, 1));
+    z-index: 2;
+    pointer-events: none; /* Allows user to click buttons through the fade */
+}
+
+/* Caption and Text Styling */
+.carousel-caption {
+    position: absolute;
+    top: 48%; /* Centered vertically in the larger height */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 5;
+}
+
+.brand-font {
+    font-size: 4.8rem; /* Scaled up for the 85vh height */
+    margin-bottom: 10px;
+    text-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.carousel-caption p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Signup/Shop Button */
+.shop-now-btn {
+    display: inline-block;
+    padding: 14px 45px;
+    background: #ffffff;
+    color: #333;
+    text-decoration: none;
+    border-radius: 30px; /* Pill shape from source image */
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 30px;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.shop-now-btn:hover {
+    background: #30a632; /* Brand green */
+    color: white;
+    transform: scale(1.05);
+}
+
+/* ====== Vertical Minimalist Grid ====== */
+.vertical-card-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding-bottom: 80px;
+}
+
+.minimal-card {
+    width: 280px;
+    background: rgba(10, 10, 10, 0.6); /* Darker, less blur for a sharper look */
+    border-left: 3px solid transparent; /* The hidden accent border */
+    border-radius: 4px; /* Sharper corners for a "premium" feel */
+    overflow: hidden;
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.minimal-card:hover {
+    background: rgba(20, 20, 20, 0.9);
+    border-left: 3px solid #30a632; /* Reveals the brand green on hover */
+    transform: translateX(10px); /* Slides slightly to the right instead of up */
+}
+
+/* Image styling */
+.minimal-img-box {
+    width: 100%;
+    height: 350px; /* Much taller for a vertical look */
+    overflow: hidden;
+}
+
+.minimal-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.8;
+    transition: 0.5s;
+}
+
+.minimal-card:hover .minimal-img-box img {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+/* Details styling */
+.minimal-details {
+    padding: 20px;
+    color: white;
+}
+
+.brand-name {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #30a632;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.minimal-details h3 {
+    font-size: 1.2rem;
+    margin: 0 0 15px;
+    font-weight: 300; /* Light font weight for elegance */
+}
+
+.minimal-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 15px;
+}
+
+.view-link {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.minimal-card:hover .view-link {
+    color: #30a632;
+    padding-right: 5px;
+}
+
+/* ====== Updated Vertical Minimalist Grid ====== */
+.vertical-card-grid {
+    display: flex;
+    justify-content: center; /* Centers the row of cards */
+    align-items: stretch;    /* Ensures all cards are the same height */
+    gap: 20px;               /* Spacing between the 4 cards */
+    flex-wrap: nowrap;       /* FORCES all items into 1 single row */
+    max-width: 1300px;       /* Increased to fit 4 cards across */
+    margin: 0 auto;
+    padding-bottom: 80px;
+    overflow-x: auto;        /* Adds a scrollbar on mobile so the layout doesn't break */
+}
+
+.minimal-card {
+    flex: 1;                 /* Allows cards to grow/shrink equally */
+    min-width: 250px;        /* Minimum width before showing scrollbar */
+    max-width: 300px;        /* Prevents cards from getting too wide */
+    background: rgba(10, 10, 10, 0.6);
+    border-left: 3px solid transparent;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+/* ====== Mega Footer ====== */
+.mega-footer {
+    background-color: #0b0b0b;
+    color: #ccc;
+    padding-top: 60px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+}
+
+/* Footer Sections */
+.footer-section h4 {
+    color: white;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.footer-section h4::after {
+    content: "";
+    width: 40px;
+    height: 2px;
+    background-color: #30a632;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+}
+
+.footer-logo {
+    color: #30a632;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 8px rgba(48,166,50,0.4);
+}
+
+.footer-section p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.footer-section span {
+    color: #30a632;
+}
+
+/* Links */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: #ccc;
+    transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: #30a632;
+    padding-left: 6px;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    margin-top: 50px;
+    padding: 20px;
+    border-top: 1px solid #222;
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+}
+
+/* Existing Global Styles */
+.advanced-header {
+    background: #050801;
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                      url('614824-3840x2160-desktop-4k-belarus-wallpaper-image.jpg');
+    background-size: cover;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #050801;
+    font-family: Arial, sans-serif;
+}
+
+/* ====== Floating Cart Trigger ====== */
+.cart-trigger {
+    position: fixed;
+    top: 90px;
+    right: 30px;
+    z-index: 999;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cart-icon-bg {
+    background: #30a632;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    box-shadow: 0 4px 15px rgba(48, 166, 50, 0.4);
+    transition: 0.3s;
+}
+
+.cart-trigger:hover .cart-icon-bg {
+    transform: scale(1.1);
+    background: white;
+    color: #30a632;
+}
+
+.cart-badge {
+    background: #ff4d4d;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 2px 7px;
+    border-radius: 50px;
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    border: 2px solid #050801;
+}
+
+/* ====== Cart Side Drawer (BAG) ====== */
+.cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+    z-index: 2000;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.cart-overlay.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+.cart-drawer {
+    position: absolute;
+    top: 0;
+    right: -450px;
+    width: 100%;
+    max-width: 450px;
+    height: 100%;
+    background: #0b0b0b;
+    border-left: 1px solid rgba(48, 166, 50, 0.3);
+    display: flex;
+    flex-direction: column;
+    transition: 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.cart-overlay.active .cart-drawer {
+    right: 0;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 20px;
+}
+
+.cart-title {
+    color: #30a632;
+    letter-spacing: 2px;
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.remove-all-btn {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #333;
+    color: white;
+    padding: 6px 12px;
+    font-size: 0.7rem;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.close-cart {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-cart:hover {
+    color: #30a632;
+}
+
+/* Content Area */
+.cart-content {
+    flex: 1;
+    overflow-y: auto;
+    padding-top: 30px;
+}
+
+.empty-cart-msg {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    padding: 40px 20px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.5);
+    border: 1px dashed rgba(48, 166, 50, 0.2);
+}
+
+.order-note-container {
+    margin-top: 40px;
+}
+
+.order-note-container label {
+    display: block;
+    color: white;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.order-note-container textarea {
+    width: 100%;
+    background: #141414;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 12px;
+    color: white;
+    resize: none;
+    height: 100px;
+    outline: none;
+}
+
+.order-note-container textarea:focus {
+    border-color: #30a632;
+}
+
+/* Footer Area */
+.cart-footer {
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.shipping-info {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.4);
+    margin-bottom: 15px;
+}
+
+.checkout-btn {
+    width: 100%;
+    background: #30a632;
+    color: black;
+    border: none;
+    padding: 18px;
+    font-weight: bold;
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    transition: 0.4s;
+    border-radius: 4px;
+}
+
+.checkout-btn:hover {
+    background: white;
+    box-shadow: 0 0 20px rgba(48, 166, 50, 0.4);
+}
+
+.checkout-btn .divider {
+    opacity: 0.3;
+}
